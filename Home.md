@@ -1,7 +1,7 @@
 Welcome to the avrnavsegda wiki!
 
 Project roadmap:
-- (some) modbus pc display application
+<strike>- (some) modbus pc display application</strike>
 - (some) modbus microcontroller interface
 - xmega modbus microcontroller interface
 - modbus/tcp microcontroller interface
