@@ -5,3 +5,7 @@ Project roadmap:
 - (some) modbus microcontroller interface
 - xmega modbus microcontroller interface
 - modbus/tcp microcontroller interface
+
+Sidequest:
+- own serial interface implementation
+- own tcp interface implementation(sockets)
